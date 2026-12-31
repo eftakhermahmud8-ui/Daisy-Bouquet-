@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daisy Bouquet in Letters</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage"><canvas id="view" width="540" height="960" aria-label="A daisy bouquet tied with a satin ribbon, drawn in letters, blooming"></canvas></div>
+<div id="controls">
+  <button id="wind" aria-pressed="true" title="W">wind</button>
+  <button id="play" aria-pressed="true" title="Space">animate</button>
+  <label>glow <input id="glow" type="range" min="0" max="200" value="100"></label>
+  <label>daylight <input id="day" type="range" min="30" max="130" value="100"></label>
+  <button id="replay" title="R">re-bloom</button>
+  <button id="zoom" title="Z">full size</button>
+  <button id="save" title="S">save png</button>
+</div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
